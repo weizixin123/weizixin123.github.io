@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Login Form</title>
+</head>
+<body>
+
+<h1>Nanjing University of Information Science & Technology</h1>
+<h2>Student Login Form</h2>
+
+<p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Us</a> |
+    <a href="registration.html">Registration</a> |
+    <a href="login.html">Login</a>
+</p>
+
+<h3>Personal Information</h3>
+
+<form action="submit-login.html" method="get">
+    <label for="login-email">Email Address:</label><br>
+    <input type="email" id="login-email" name="login-email" placeholder="Enter your registered email" required><br><br>
+
+    <label for="login-password">Password:</label><br>
+    <input type="password" id="login-password" name="login-password" placeholder="Enter your password" required><br><br>
+
+    <button type="button" onclick="window.location.href='registration.html'">No Account? Go to Register</button>
+    <input type="submit" value="Login" style="margin-left: 10px;">
+</form>
+
+<footer style="margin-top: 20px;">
+    <p>&copy; 2025 Campus Website. All rights reserved.</p>
+</footer>
+</body>
+</html>
